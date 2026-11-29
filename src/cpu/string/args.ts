@@ -83,6 +83,8 @@ export function parseArgs(input: string): Record<string, any> {
 				value = true;
 			} else if (trimmed.toLowerCase() === "false") {
 				value = false;
+			} else if (trimmed.toLowerCase() === "null") {
+				value = null;
 			} else if (!Number.isNaN(Number(trimmed))) {
 				value = Number(trimmed);
 			} else if (
