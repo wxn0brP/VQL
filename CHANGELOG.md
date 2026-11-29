@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.14.2](https://github.com/wxn0brP/VQL/compare/v0.14.1...v0.14.2) (2026-11-29)
+
+
+### Features
+
+* improve vql.d.ts ([438f7f5](https://github.com/wxn0brP/VQL/commit/438f7f5232bdbc7c3a852f82b285597f844c6475))
+
+
+### Bug Fixes
+
+* null support ([e130f36](https://github.com/wxn0brP/VQL/commit/e130f36e63193b7cb53b764d0dadc380f71bb46d))
+
 ### [0.14.1](https://github.com/wxn0brP/VQL/compare/v0.14.0...v0.14.1) (2026-11-27)
 
 
